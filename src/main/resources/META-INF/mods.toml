@@ -1,0 +1,26 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="nanosuit"
+version="1.0.0"
+displayName="Nano Suit"
+description='''
+Нано-костюм: отдельный слот (клавиша N), включение по клавише G,
+полупрозрачный зелёный интерфейс.
+'''
+
+[[dependencies.nanosuit]]
+    modId="forge"
+    mandatory=true
+    versionRange="[47.1.0,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.nanosuit]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.20.1,1.21)"
+    ordering="NONE"
+    side="BOTH"
